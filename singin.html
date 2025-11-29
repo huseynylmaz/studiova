@@ -1,0 +1,69 @@
+  <!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Studiova Login</title>
+
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Icons -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+
+    <style>
+      /* Hover effects */
+      
+
+      .login-button:hover {
+        transform: translateY(-2px);
+      }
+    </style>
+  </head>
+
+  <body class="d-flex justify-content-center align-items-center min-vh-100 bg-light">
+    <div class="card p-4 shadow-lg" style="width: 100%; max-width: 380px; border-radius: 1.5rem;">
+      <h2 class="text-center mb-4 fw-bold">Studiova.</h2>
+
+      <div class="d-flex gap-2 mb-3">
+        <button class="btn btn-outline-secondary flex-fill social-btn">
+          <i class="fab fa-google text-danger me-2"></i> Sign In
+        </button>
+        <button class="btn btn-outline-secondary flex-fill social-btn">
+          <i class="fab fa-github me-2"></i> Sign In
+        </button>
+      </div>
+
+      <div class="text-center text-muted fw-medium mb-3 position-relative">
+        <span class="px-2 bg-white">OR</span>
+        <hr class="position-absolute top-50 start-0 w-100"/>
+      </div>
+
+      <form>
+        <div class="mb-3">
+          <label class="form-label">Email</label>
+          <input type="email" class="form-control" placeholder="" />
+        </div>
+
+        <div class="mb-4">
+          <label class="form-label">Password</label>
+          <input type="password" class="form-control" placeholder="" />
+        </div>
+
+        <button class="btn btn-dark w-100 login-button">Sign in</button>
+      </form>
+
+      <div class="text-center mt-3">
+        <a href="#" class="d-block mb-2 text-decoration-none">Forget Password?</a>
+        <span class="text-muted">Not a member yet? </span>
+        <a class="text-decoration-none" href="#">Sign in</a>
+      </div>
+    </div>
+  </body>
+</html>

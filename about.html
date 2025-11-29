@@ -1,0 +1,257 @@
+ <!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Studiova</title>
+
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+    />
+
+    <style>
+      /* Custom CSS only where Bootstrap doesn't cover */
+     
+      .moving-text {
+        white-space: nowrap;
+        display: inline-block;
+        animation: slide 23s linear infinite;
+      }
+
+      @keyframes slide {
+        0% {
+          transform: translateX(100%);
+        }
+        100% {
+          transform: translateX(-100%);
+        }
+      }
+    </style>
+  </head>
+
+  <body class="bg-light pt-80">
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-light bg-white shadow-sm fixed-top px-4">
+      <span class="navbar-brand fs-2 fw-bold">
+        Studiova<span class="text-success">.</span>
+      </span>
+      <button
+        class="btn btn-light rounded-circle border"
+        data-bs-toggle="offcanvas"
+        data-bs-target="#offcanvasMenu"
+      >
+        <i class="bi bi-list fs-4"></i>
+      </button>
+    </nav>
+
+    <!-- OFFCANVAS MENU -->
+    <div class="offcanvas offcanvas-end bg-white" tabindex="-1" id="offcanvasMenu">
+      <div class="offcanvas-header border-bottom">
+        <h5 class="offcanvas-title fw-bold">Menu</h5>
+        <button class="btn-close" data-bs-dismiss="offcanvas"></button>
+      </div>
+
+      <div class="offcanvas-body">
+        <a class="d-block fs-5 mb-3 text-dark text-decoration-none fw-semibold" href="./index.html">Home</a>
+        <a class="d-block fs-5 mb-3 text-dark text-decoration-none" href="./about.html">About</a>
+        <a class="d-block fs-5 mb-3 text-dark text-decoration-none" href="./projects.html">Projects</a>
+        <a class="d-block fs-5 mb-3 text-dark text-decoration-none" href="./blog.html">Blog</a>
+        <a class="d-block fs-5 mb-3 text-dark text-decoration-none" href="./services.html">Services</a>
+        <a class="d-block fs-5 mb-3 text-dark text-decoration-none" href="./contact.html">Contact</a>
+        <a class="d-block fs-5 mb-4 text-dark text-decoration-none" href="./docs.html">Docs</a>
+
+        <div class="mb-4">
+          <a href="./singin.html" class="me-3 btn btn-outline-dark rounded-pill px-4">Sign In</a>
+          <a href="./singup.html" class="btn btn-dark rounded-pill px-4">Sign Up</a>
+        </div>
+
+        <div class="text-muted small">
+          +1-212-456-7890
+          <p class="mb-0">info@wrappixel.com</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- HEADER SECTION -->
+    <div class="container-fluid p-0 position-relative">
+      <img src="./imges/about .2.jpg" class="img-fluid w-100 vh-100" style="object-fit: cover;" alt="">
+
+      <div class="position-absolute bottom-0 start-0 p-5 text-white" style="max-width: 650px; background: rgba(0,0,0,.45); border-top-right-radius: 20px; backdrop-filter: blur(4px);">
+        <p class="mb-2 fs-5">
+          We create <span class="text-success fw-bold">high-performing</span> digital designs that elevate brands and enhance conversions.
+        </p>
+        <h1 class="display-1 fw-bold">Studiova</h1>
+        <button class="btn btn-success rounded-pill px-4 fs-4 mt-3">
+          <i class="bi bi-arrow-up-right"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- ABOUT SECTION -->
+    <div class="container mt-5">
+      <div class="row">
+        <div class="col-md-4">
+          <h1 class="fw-bold display-4">Studiova.</h1>
+        </div>
+        <div class="col-md-8">
+          <p class="fw-bold lh-lg">
+            It’s a canvas for your creativity. It’s your opportunity to transform bold ideas into dynamic, interactive experiences. Your work can shape identities, tell compelling stories, or spark meaningful change...
+          </p>
+          <p class="fw-bold lh-lg mt-4">
+            At Studiova, we bring ideas to life through a range of services: branding, web development, agency solutions, content creation, SaaS, and motion & 3D modeling...
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- STATS SECTION -->
+    <div class="container my-5 py-5">
+      <div class="row text-center text-md-start">
+        <div class="col-md-4 mb-5">
+          <h1 class="fw-bold display-4">45+</h1>
+          <hr />
+          <p class="text-muted">Presence in global markets...</p>
+        </div>
+        <div class="col-md-4 mb-5">
+          <h1 class="fw-bold display-4">15M</h1>
+          <hr />
+          <p class="text-muted">In strategic investments...</p>
+        </div>
+        <div class="col-md-4 mb-5">
+          <h1 class="fw-bold display-4">158+</h1>
+          <hr />
+          <p class="text-muted">Trusted brand collaborations...</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- IMAGE + MOVING TEXT -->
+    <div class="container-fluid p-0">
+      <img src="./imges/about-img.jpg" class="img-fluid w-100 vh-100" style="object-fit: cover;" alt="">
+      <div class="bg-success py-3 overflow-hidden">
+        <div class="moving-text fw-bold fs-4 text-dark">
+          Agency • Content creation • SaaS • Motion & 3D modeling • Photography • Branding ...
+        </div>
+      </div>
+    </div>
+
+    <!-- TEAM SECTION -->
+    <div class="d-flex align-items-center gap-3 mb-4 mt-5">
+      <span class="badge rounded-pill bg-success px-3 py-3">06</span>
+      <span class="btn btn-dark rounded-pill px-4 py-1">the team</span>
+    </div>
+
+    <h1 class="text-center fw-bold">Meet our team</h1>
+    <p class="text-muted text-center mb-5">
+      Our team is committed to redefining digital experiences through innovative web solutions...
+    </p>
+
+    <div class="container py-4">
+      <div class="row g-4 justify-content-center">
+        <div class="col-lg-3 col-md-4 col-sm-6">
+          <div class="card border-0 shadow-sm h-100">
+            <img src="./imges/team-img-1.jpg" class="card-img-top" alt="Profile">
+            <div class="card-body text-center">
+              <h5 class="card-title mb-1">Martha Finley</h5>
+              <p class="text-muted">Creative Director</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-4 col-sm-6">
+          <div class="card border-0 shadow-sm h-100">
+            <img src="./imges/team-img-2.jpg" class="card-img-top" alt="Profile">
+            <div class="card-body text-center">
+              <h5 class="card-title mb-1">Floyd Miles</h5>
+              <p class="text-muted">Marketing Specialist</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-4 col-sm-6">
+          <div class="card border-0 shadow-sm h-100">
+            <img src="./imges/team-img-3.jpg" class="card-img-top" alt="Profile">
+            <div class="card-body text-center">
+              <h5 class="card-title mb-1">Glenna Snyder</h5>
+              <p class="text-muted">Lead Designer</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-4 col-sm-6">
+          <div class="card border-0 shadow-sm h-100">
+            <img src="./imges/team-img-4.jpg" class="card-img-top" alt="Profile">
+            <div class="card-body text-center">
+              <h5 class="card-title mb-1">Albert Flores</h5>
+              <p class="text-muted">UI/UX Designer</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white pt-5 pb-3 mt-5">
+      <div class="container-fluid">
+        <div class="row px-4 justify-content-between">
+          <div class="col-lg-5 col-md-4 mb-4">
+            <h2 class="fw-bold fs-2 mb-4">Build something together?</h2>
+            <div class="d-flex align-items-center text-secondary mb-3">
+              <div class="rounded-circle border border-success text-success d-flex justify-content-center align-items-center me-2" style="width:32px; height:32px">
+                <i class="bi bi-arrow-up-right"></i>
+              </div>
+              info@wrappixel.com
+            </div>
+            <div class="d-flex align-items-center text-secondary">
+              <div class="rounded-circle border border-success text-success d-flex justify-content-center align-items-center me-2" style="width:32px; height:32px">
+                <i class="bi bi-geo-alt-fill"></i>
+              </div>
+              123 Main Street, New York
+            </div>
+          </div>
+
+          <div class="col-lg-2 col-md-3 mb-4">
+            <ul class="list-unstyled">
+              <li><a href="#" class="text-white text-decoration-none py-1 d-block">Home</a></li>
+              <li><a href="#" class="text-white text-decoration-none py-1 d-block">About</a></li>
+              <li><a href="#" class="text-white text-decoration-none py-1 d-block">Services</a></li>
+              <li><a href="#" class="text-white text-decoration-none py-1 d-block">Work</a></li>
+              <li><a href="#" class="text-white text-decoration-none py-1 d-block">Terms</a></li>
+              <li><a href="#" class="text-white text-decoration-none py-1 d-block">Privacy Policy</a></li>
+              <li><a href="#" class="text-white text-decoration-none py-1 d-block">Error 404</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-3 col-md-3 mb-4">
+            <ul class="list-unstyled">
+              <li><a href="#" class="text-white text-decoration-none py-1 d-block">Facebook</a></li>
+              <li><a href="#" class="text-white text-decoration-none py-1 d-block">Instagram</a></li>
+              <li><a href="#" class="text-white text-decoration-none py-1 d-block">Twitter</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-2 col-md-2 text-end d-none d-md-block">
+            <p class="mb-0 text-white-50">© Studiova copyright 2025</p>
+          </div>
+        </div>
+
+        <div class="row px-4 mt-3">
+          <div class="col-12 text-md-center">
+            <p class="text-muted small">
+             <strong class="text-white-50">Distributed by ThemeWagon</strong>
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

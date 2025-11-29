@@ -1,0 +1,1295 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Studiova</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+    />
+    <style>
+      .scroll-wrapper {
+        position: relative;
+        width: 100%;
+      }
+
+      .scroll-track {
+        display: flex;
+        animation: scroll-left 25s linear infinite;
+      }
+
+      .img-box {
+        width: 320px;
+        height: 220px;
+        overflow: hidden;
+        border-radius: 12px;
+      }
+
+      @keyframes scroll-left {
+        0% {
+          transform: translateX(0);
+        }
+        100% {
+          transform: translateX(-50%);
+        }
+      }
+
+      .marquee-track {
+        width: max-content;
+        animation: marquee 20s linear infinite;
+      }
+
+      @keyframes marquee {
+        from {
+          transform: translateX(0);
+        }
+        to {
+          transform: translateX(-50%);
+        }
+      }
+    </style>
+  </head>
+
+  <body style="overflow-x: hidden">
+    <!-- NAV -->
+    <nav
+      class="navbar navbar-light bg-white shadow-sm px-4 position-fixed w-100"
+      style="z-index: 1050; top: 0; left: 0"
+    >
+      <span class="navbar-brand mb-0 h1 fs-2 fw-bold">
+        Studiova<span class="text-success">.</span>
+      </span>
+
+      <button
+        class="btn btn-light rounded-circle border"
+        data-bs-toggle="offcanvas"
+        data-bs-target="#offcanvasMenu"
+      >
+        <i class="bi bi-list fs-4"></i>
+      </button>
+    </nav>
+
+    <!-- MENU -->
+    <div
+      class="offcanvas offcanvas-end bg-white"
+      tabindex="-1"
+      id="offcanvasMenu"
+    >
+      <div class="offcanvas-header border-bottom">
+        <h5 class="offcanvas-title fw-bold">Menu</h5>
+        <button class="btn-close" data-bs-dismiss="offcanvas"></button>
+      </div>
+
+      <div class="offcanvas-body">
+        <a
+          class="d-block fs-5 mb-3 text-dark text-decoration-none fw-semibold"
+          href="./index.html"
+          >Home</a
+        >
+        <a
+          class="d-block fs-5 mb-3 text-dark text-decoration-none"
+          href="./about.html"
+          >About</a
+        >
+        <a
+          class="d-block fs-5 mb-3 text-dark text-decoration-none"
+          href="./projects.html"
+          >Projects</a
+        >
+        <a
+          class="d-block fs-5 mb-3 text-dark text-decoration-none"
+          href="./blog.html"
+          >Blog</a
+        >
+        <a
+          class="d-block fs-5 mb-3 text-dark text-decoration-none"
+          href="./services.html"
+          >Services</a
+        >
+        <a
+          class="d-block fs-5 mb-3 text-dark text-decoration-none"
+          href="./contact.html"
+          >Contact</a
+        >
+        <a
+          class="d-block fs-5 mb-4 text-dark text-decoration-none"
+          href="./docs.html"
+          >Docs</a
+        >
+
+        <div class="mb-4">
+          <a
+            href="./singin.html"
+            class="me-3 btn btn-outline-dark rounded-pill px-4"
+            >Sign In</a
+          >
+          <a href="./singup.html" class="btn btn-dark rounded-pill px-4"
+            >Sign Up</a
+          >
+        </div>
+
+        <div class="text-muted small">
+          +1-212-456-7890
+          <p class="mb-0">info@wrappixel.com</p>
+        </div>
+      </div>
+    </div>
+    <!-- HERO -->
+    <div class="container-fluid p-0">
+      <div class="position-relative">
+        <!-- Background Image -->
+        <img
+          src="./imges/img 1.jpg"
+          class="img-fluid w-100"
+          style="height: 100vh; object-fit: cover"
+          alt=""
+        />
+
+        <!-- Text & Button Overlay -->
+        <div
+          class="position-absolute bottom-0 start-0 p-5 text-white"
+          style="
+            max-width: 650px;
+            background: rgba(0, 0, 0, 0.45);
+            border-top-right-radius: 20px;
+            backdrop-filter: blur(4px);
+          "
+        >
+          <p class="mb-2 fs-5">
+            We create
+            <span class="text-success fw-bold">high-performing</span>
+            digital designs that elevate brands and enhance conversions.
+          </p>
+
+          <h1 class="display-1 fw-bold">Studiova</h1>
+
+          <button class="btn btn-success rounded-pill px-4 fs-4 mt-3">
+            <i class="bi bi-arrow-up-right"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="container py-5">
+      <div class="d-flex align-items-center gap-3 mb-4 mt-5">
+        <span class="badge rounded-pill bg-success px-3 py-3">01</span>
+        <hr />
+        <span class="btn btn-dark rounded-pill px-4 py-1">Services</span>
+      </div>
+      <div class="row align-items-center">
+        <!-- LEFT IMAGE -->
+        <div class="col-lg-4 mb-4 mb-lg-0">
+          <img
+            src="./imges/stats-facts-bg (1).svg"
+            alt="design image"
+            class="img-fluid w-100 rounded"
+          />
+        </div>
+
+        <!-- RIGHT CONTENT -->
+        <div class="col-lg-6">
+          <h1 class="fw-bold mb-3" style="font-size: 2.5rem">
+            High quality web design solutions you can trust.
+          </h1>
+
+          <p class="text-muted mb-4">
+            When selecting a web design agency, it's essential to consider its
+            reputation, experience, and the specific needs of your project.
+          </p>
+
+          <!-- STATS -->
+          <div class="row pt-3 border-top">
+            <div class="col-md-4 mb-4">
+              <div class="stat-number fs-5">40K+</div>
+              <div class="stat-caption fs-5">
+                People who have launched their websites
+              </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+              <div class="stat-number fs-4">238+</div>
+              <div class="stat-caption fs-5">Experienced professionals</div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+              <div class="stat-number fs-5">3M+</div>
+              <div class="stat-caption fs-5">
+                Support messages & live consultations
+              </div>
+            </div>
+          </div>
+
+          <!-- BUTTON -->
+          <a
+            href="#"
+            class="accent-btn d-inline-flex fw-bold w-35 h-35 align-items-center text-decoration-none border-radius-40 text-dark mt-3 bg-success gap-3 p-3"
+            style="border-radius: 40px"
+          >
+            Who we are
+            <span class="circle"> ➜ </span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Featured Projects Section -->
+    <div class="container py-5">
+      <h2 class="fw-bold mb-4">Featured Projects</h2>
+
+      <div class="scroll-wrapper overflow-hidden">
+        <div class="scroll-track d-flex">
+          <!-- عناصر العرض (سنكررها لاحقاً للحركة اللامتناهية) -->
+          <div class="item me-4">
+            <div class="img-box">
+              <img
+                src="./imges/portfolio-img-1.jpg"
+                class="img-fluid w-100 h-100 rounded"
+              />
+            </div>
+            <h5 class="mt-2 mb-0 fw-bold">Amber Bottle</h5>
+            <p class="text-muted small">Web development · Digital design</p>
+          </div>
+
+          <div class="item me-4">
+            <div class="img-box">
+              <img
+                src="./imges/portfolio-img-2.jpg"
+                class="img-fluid w-100 h-100 rounded"
+              />
+            </div>
+            <h5 class="mt-2 mb-0 fw-bold">Pixelforg0e</h5>
+            <p class="text-muted small">UI/UX design · Web development</p>
+          </div>
+
+          <div class="item me-4">
+            <div class="img-box">
+              <img
+                src="./imges/portfolio-img-3.jpg"
+                class="img-fluid w-100 h-100 rounded"
+              />
+            </div>
+            <h5 class="mt-2 mb-0 fw-bold">BioTrack LIMS</h5>
+            <p class="text-muted small">Brand identity · Digital design</p>
+          </div>
+
+          <div class="item me-4">
+            <div class="img-box">
+              <img
+                src="./imges/portfolio-img-4.jpg"
+                class="img-fluid w-100 h-100 rounded"
+              />
+            </div>
+            <h5 class="mt-2 mb-0 fw-bold">BioTrack LIMS</h5>
+            <p class="text-muted small">Brand identity · Digital design</p>
+          </div>
+
+          <!-- نكرر العناصر للحركة اللامتناهية -->
+          <div class="item me-4">
+            <div class="img-box">
+              <img
+                src="./imges/portfolio-img-1.jpg"
+                class="img-fluid w-100 h-100 rounded"
+              />
+            </div>
+            <h5 class="mt-2 mb-0 fw-bold">Amber Bottle</h5>
+            <p class="text-muted small">Web development · Digital design</p>
+          </div>
+
+          <div class="item me-4">
+            <div class="img-box">
+              <img
+                src="./imges/portfolio-img-2.jpg"
+                class="img-fluid w-100 h-100 rounded"
+              />
+            </div>
+            <h5 class="mt-2 mb-0 fw-bold">Pixelforg0e</h5>
+            <p class="text-muted small">UI/UX design · Web development</p>
+          </div>
+
+          <div class="item me-4">
+            <div class="img-box">
+              <img
+                src="./imges/portfolio-img-3.jpg"
+                class="img-fluid w-100 h-100 rounded"
+              />
+            </div>
+            <h5 class="mt-2 mb-0 fw-bold">BioTrack LIMS</h5>
+            <p class="text-muted small">Brand identity · Digital design</p>
+          </div>
+
+          <div class="item me-4">
+            <div class="img-box">
+              <img
+                src="./imges/portfolio-img-4.jpg"
+                class="img-fluid w-100 h-100 rounded"
+              />
+            </div>
+            <h5 class="mt-2 mb-0 fw-bold">BioTrack LIMS</h5>
+            <p class="text-muted small">Brand identity · Digital design</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="py-5" style="background: #0a101b">
+      <div class="container">
+        <!-- Top Section -->
+        <div class="row justify-content-center text-center mb-5">
+          <div class="d-flex align-items-center gap-3 mb-4 mt-5">
+            <span class="badge rounded-pill bg-success px-3 py-3">03</span>
+
+            <span class="btn btn-dark rounded-pill px-4 py-1">Services</span>
+          </div>
+
+          <h2 class="fw-bold display-5 text-white mt-4">What we do</h2>
+
+          <p class="text-white mt-3">
+            A glimpse into our creativity—exploring innovative designs,
+            successful collaborations, and transformative digital experiences.
+          </p>
+        </div>
+      </div>
+
+      <!-- Content Row -->
+      <div class="row">
+        <!-- LEFT IMAGE -->
+        <div class="col-md-4">
+          <div class="tab-content">
+            <div class="tab-pane fade show active" id="img-brand">
+              <img
+                src="./imges/services-img-1.jpg"
+                class="img-fluid rounded shadow"
+              />
+            </div>
+
+            <div class="tab-pane fade" id="img-web">
+              <img
+                src="./imges/services-img-2.jpg"
+                class="img-fluid rounded shadow"
+              />
+            </div>
+
+            <div class="tab-pane fade" id="img-content">
+              <img
+                src="./imges/services-img-3.jpg"
+                class="img-fluid rounded shadow"
+              />
+            </div>
+
+            <div class="tab-pane fade" id="img-motion">
+              <img
+                src="./imges/services-img-4.jpg"
+                class="img-fluid rounded shadow"
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT TABS -->
+        <div class="col-md-8 text-white">
+          <ul class="nav nav-tabs border-0 flex-column">
+            <li class="nav-item mb-4">
+              <a
+                class="nav-link active text-dark fw-bold"
+                data-bs-toggle="tab"
+                href="#img-brand"
+              >
+                <h3 class="m-0">Brand identity</h3>
+              </a>
+              <p class="mt-2">
+                When selecting a web design agency, it's essential to consider
+                its reputation.
+              </p>
+            </li>
+
+            <li class="nav-item mb-4">
+              <a
+                class="nav-link text-dark"
+                data-bs-toggle="tab"
+                href="#img-web"
+              >
+                <h3 class="m-0">Web development</h3>
+              </a>
+              <p class="mt-2">Choose an agency that aligns with your goals.</p>
+            </li>
+
+            <li class="nav-item mb-4 text-success">
+              <a
+                class="nav-link text-dark"
+                data-bs-toggle="tab"
+                href="#img-content"
+              >
+                <h3 class="m-0">Content creation</h3>
+              </a>
+              <p class="mt-2 text-light">
+                Quality content enhances your brand communication.
+              </p>
+            </li>
+
+            <li class="nav-item mb-4">
+              <a
+                class="nav-link text-dark"
+                data-bs-toggle="tab"
+                href="#img-motion"
+              >
+                <h3 class="m-0">Motion & 3D modeling</h3>
+              </a>
+              <p class="mt-2 text-light">
+                Motion graphics bring your ideas to life visually.
+              </p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <div class="d-flex align-items-center gap-3 mb-4 mt-5">
+      <span class="badge rounded-pill bg-success px-3 py-3">05</span>
+      <hr />
+      <span class="btn btn-dark rounded-pill px-4 py-1">About Us</span>
+    </div>
+
+    <section class="py-5">
+      <div class="container">
+        <div class="row g-4">
+          <!-- Left Text -->
+          <div class="col-md-3 d-flex flex-column justify-content-center">
+            <h2 class="fw-bold display-5">Why choose us</h2>
+
+            <p class="text-muted mt-3" style="max-width: 280px">
+              We blend creativity with strategy to craft unique digital
+              experiences that make an impact. With a focus on innovation,
+              attention to details.
+            </p>
+          </div>
+
+          <!-- Middle Card -->
+          <div class="col-md-3">
+            <div
+              class="p-4 rounded shadow-sm h-100"
+              style="background: #d7f0a5"
+            >
+              <div class="text-warning">★★★★☆</div>
+
+              <p class="fs-5 mt-3">
+                The team exceeded our expectations with a stunning brand
+                identity.
+              </p>
+
+              <h2 class="fw-bold mt-4">98.6%</h2>
+              <small class="text-muted">Customer satisfaction</small>
+
+              <div class="d-flex align-items-center mt-4">
+                <img
+                  width="80px"
+                  src="./imges/avatar-1.png"
+                  class="rounded-circle me-2"
+                />
+                <div>
+                  <strong>Wade Warren</strong><br />
+                  <small class="text-muted">Bank of America</small>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column (image + card below it) -->
+          <div class="col-md-3">
+            <div class="row g-3">
+              <!-- IMAGE -->
+              <div class="col-12">
+                <div
+                  class="rounded overflow-hidden shadow-sm"
+                  style="height: 200px"
+                >
+                  <img
+                    src="./imges/services-img-2.jpg"
+                    class="w-100 h-100"
+                    style="object-fit: cover"
+                  />
+                </div>
+              </div>
+
+              <!-- BLUE CARD -->
+              <div class="col-12">
+                <div
+                  class="p-4 rounded shadow-sm text-white"
+                  style="background: #27326b"
+                >
+                  <h2 class="fw-bold">500+</h2>
+                  <p class="mb-3">Successful projects completed</p>
+
+                  <div class="d-flex">
+                    <img
+                      width="50px"
+                      src="./imges/user-1.jpg"
+                      class="rounded-circle me-2"
+                    />
+                    <img
+                      width="50px"
+                      src="./imges/user-2.jpg"
+                      class="rounded-circle me-2"
+                    />
+                    <img
+                      width="50px"
+                      src="./imges/user-3.jpg"
+                      class="rounded-circle me-2"
+                    />
+                    <img
+                      width="50px"
+                      src="./imges/user-4.jpg"
+                      class="rounded-circle me-2"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bottom Right Text (FULLY FIXED) -->
+          <div class="col-md-3 mt-3">
+            <h3 class="fw-bold">238+</h3>
+            <small class="text-muted">Brands served worldwide</small>
+
+            <h2 class="fw-bold mt-4">Studiova.</h2>
+            <p class="text-muted">
+              Our global reach allows us to create unique, culturally relevant
+              designs for businesses across different industries.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="d-flex align-items-center gap-3 mb-4 mt-5">
+      <span class="badge rounded-pill bg-success px-3 py-3">05</span>
+
+      <span class="btn btn-dark rounded-pill px-4 py-1">Testimonial</span>
+    </div>
+
+    <h1 class="text-center fw-bold">Stories from clients</h1>
+    <p class="text-muted text-center mb-5"></p>
+
+    <section class="py-5 mt-5">
+      <div class="container">
+        <div class="row g-4">
+          <!-- Card 1 -->
+          <div class="col-md-3">
+            <div
+              class="p-4 rounded shadow-sm"
+              style="background: #c3e857; height: 295px"
+            >
+              <small class="text-muted">Hear from them</small>
+              <p class="mt-3 fs-5">
+                Our website redesign was flawless. They understood our vision
+                perfectly!
+              </p>
+
+              <div class="d-flex align-items-center mt-4">
+                <img
+                  height="80px"
+                  src="./imges/testimonial-1.jpg"
+                  class="rounded-circle me-3"
+                />
+                <div>
+                  <strong>Albert Flores</strong><br />
+                  <small class="text-muted">MasterCard</small>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="col-md-6">
+            <div
+              class="p-4 rounded shadow-sm text-white"
+              style="background: #1f1f21"
+            >
+              <small class="text-light">Hear from them</small>
+              <p class="mt-3 fs-5">
+                From concept to execution, they delivered outstanding results.
+                Highly recommend their expertise!
+              </p>
+
+              <div class="text-warning mb-2">
+                ★★★★★ <span class="text-white">4.0</span>
+              </div>
+
+              <div class="d-flex align-items-center mt-3">
+                <img
+                  width="80px"
+                  src="./imges/testimonial-2.jpg"
+                  class="rounded-circle me-2"
+                />
+                <div>
+                  <strong>Robert Fox</strong><br />
+                  <small class="text-light">Mitsubishi</small>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="col-md-3">
+            <div class="p-4 rounded shadow-sm" style="background: #f5f5f5">
+              <small class="text-muted">Hear from them</small>
+              <p class="mt-3 fs-5">
+                Super smooth process with incredible results. Highly recommend!
+              </p>
+
+              <div class="d-flex align-items-center mt-4">
+                <img
+                  width="80px"
+                  src="./imges/testimonial-3.jpg"
+                  class="rounded-circle me-2"
+                />
+                <div>
+                  <strong>Jenny Wilson</strong><br />
+                  <small class="text-muted">Pizza Hut</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Title Row -->
+    <div class="d-flex align-items-center gap-3 mb-4 mt-5">
+      <span class="badge rounded-pill bg-success px-3 py-3">06</span>
+
+      <span class="btn btn-dark rounded-pill px-4 py-1">the team</span>
+    </div>
+
+    <!-- Section Title -->
+    <h1 class="text-center fw-bold">Meet our team</h1>
+    <p class="text-muted text-center mb-5">
+      Our team is committed to redefining digital experiences through innovative
+      web solutions while fostering a diverse and collaborative environment.
+    </p>
+
+    <!-- Team Cards -->
+    <div class="container py-4">
+      <div class="row g-4 justify-content-center">
+        <!-- Card 1 -->
+        <div class="col-lg-3 col-md-4 col-sm-6">
+          <div class="card border-0 shadow-sm h-100">
+            <img
+              src="./imges/team-img-1.jpg"
+              class="card-img-top"
+              alt="Profile"
+            />
+            <div class="card-body text-center">
+              <h5 class="card-title mb-1">Martha Finley</h5>
+              <p class="text-muted">Creative Director</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-lg-3 col-md-4 col-sm-6">
+          <div class="card border-0 shadow-sm h-100">
+            <img
+              src="./imges/team-img-2.jpg"
+              class="card-img-top"
+              alt="Profile"
+            />
+            <div class="card-body text-center">
+              <h5 class="card-title mb-1">Floyd Miles</h5>
+              <p class="text-muted">Marketing Specialist</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-lg-3 col-md-4 col-sm-6">
+          <div class="card border-0 shadow-sm h-100">
+            <img
+              src="./imges/team-img-3.jpg"
+              class="card-img-top"
+              alt="Profile"
+            />
+            <div class="card-body text-center">
+              <h5 class="card-title mb-1">Glenna Snyder</h5>
+              <p class="text-muted">Lead Designer</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="col-lg-3 col-md-4 col-sm-6">
+          <div class="card border-0 shadow-sm h-100">
+            <img
+              src="./imges/team-img-4.jpg"
+              class="card-img-top"
+              alt="Profile"
+            />
+            <div class="card-body text-center">
+              <h5 class="card-title mb-1">Albert Flores</h5>
+              <p class="text-muted">UI/UX Designer</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="d-flex align-items-center gap-3 mb-4 mt-5">
+      <span class="badge rounded-pill bg-success px-3 py-3">07</span>
+      <hr />
+      <span class="btn btn-dark rounded-pill px-4 py-1">Pricing</span>
+    </div>
+
+    <h1 class="text-center fw-bold">Affordable pricing</h1>
+    <p class="text-muted text-center">
+      A glimpse into our creativity—exploring innovative designs, successful
+      collaborations, and transformative digital experiences.
+    </p>
+
+    <div class="container mt-5">
+      <div class="row g-4">
+        <!-- Card 1 -->
+        <div class="col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h4 class="card-title">Elevate</h4>
+
+              <h3 class="fw-bold mt-2">
+                $3,499 <small class="text-muted fs-6">/month</small>
+              </h3>
+
+              <p class="text-muted">
+                Best suited for established businesses wanting a fully tailored
+                experience.
+              </p>
+
+              <hr />
+
+              <ul class="list-unstyled">
+                <li class="d-flex mb-2">
+                  <i class="bi bi-check-lg text-success me-2"></i>
+                  Everything in the Scale Plan
+                </li>
+                <li class="d-flex mb-2">
+                  <i class="bi bi-check-lg text-success me-2"></i>
+                  E-commerce functionality (if needed)
+                </li>
+                <li class="d-flex mb-2">
+                  <i class="bi bi-check-lg text-success me-2"></i>
+                  Branded email template design
+                </li>
+                <li class="d-flex mb-2">
+                  <i class="bi bi-check-lg text-success me-2"></i>
+                  Priority support for six months after launch
+                </li>
+              </ul>
+            </div>
+
+            <div class="card-footer bg-white border-0">
+              <button
+                class="btn btn-success w-100 d-flex align-items-center justify-content-center gap-2"
+              >
+                <i class="bi bi-cart-plus-fill"></i> Subscribe Now
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-lg-4">
+          <div class="card h-100 shadow border-success">
+            <div class="card-body">
+              <h4
+                class="card-title d-flex justify-content-between align-items-center"
+              >
+                Scale
+                <span class="badge bg-success">Most Popular</span>
+              </h4>
+
+              <h3 class="fw-bold mt-2">
+                <span class="text-muted text-decoration-line-through"
+                  >$2,199</span
+                >
+                $1,699 <small class="text-muted fs-6">/month</small>
+              </h3>
+
+              <p class="text-muted">
+                Perfect for growing brands needing more customization and
+                flexibility.
+              </p>
+
+              <hr />
+
+              <ul class="list-unstyled">
+                <li class="d-flex mb-2">
+                  <i class="bi bi-check-lg text-success me-2"></i>
+                  SEO enhancements for key pages
+                </li>
+                <li class="d-flex mb-2">
+                  <i class="bi bi-check-lg text-success me-2"></i>
+                  Seamless social media integration
+                </li>
+                <li class="d-flex mb-2">
+                  <i class="bi bi-check-lg text-success me-2"></i>
+                  Custom design for up to 10 pages
+                </li>
+                <li class="d-flex mb-2">
+                  <i class="bi bi-check-lg text-success me-2"></i>
+                  Custom design for up to 10 pages
+                </li>
+              </ul>
+            </div>
+
+            <div class="card-footer bg-white border-0">
+              <button
+                class="btn btn-success w-100 d-flex align-items-center justify-content-center gap-2"
+              >
+                <i class="bi bi-arrow-right-circle-fill"></i> Subscribe Now
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <div class="card-body">
+              <h4 class="card-title">Launch</h4>
+
+              <h3 class="fw-bold mt-2">
+                $699 <small class="text-muted fs-6">/month</small>
+              </h3>
+
+              <p class="text-muted">
+                A solid starting point for new businesses.
+              </p>
+
+              <hr />
+
+              <h6 class="text-muted mb-3">What’s Included:</h6>
+
+              <ul class="list-unstyled">
+                <li class="d-flex mb-2">
+                  <i class="bi bi-check-lg text-success me-2"></i>
+                  Wireframing and prototyping
+                </li>
+
+                <li class="d-flex mb-2">
+                  <i class="bi bi-check-lg text-success me-2"></i>
+                  Basic tracking setup (Google Analytics, etc.)
+                </li>
+
+                <li class="d-flex mb-2">
+                  <i class="bi bi-check-lg text-success me-2"></i>
+                  Basic performance improvements
+                </li>
+
+                <li class="d-flex mb-2">
+                  <i class="bi bi-check-lg text-success me-2"></i>
+                  Standard contact form integration
+                </li>
+              </ul>
+            </div>
+
+            <div class="card-footer bg-white border-0">
+              <button
+                class="btn btn-success w-100 d-flex align-items-center justify-content-center gap-2"
+              >
+                <i class="bi bi-rocket-fill"></i> Get Started
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container text-center py-5 mt-5">
+      <h2 class="mb-4">More than 320 trusted partners & clients</h2>
+
+      <div class="overflow-hidden">
+        <div class="marquee-track d-flex align-items-center gap-5">
+          <img src="./imges/partners-1.svg" alt="partner" class="img-fluid" />
+          <img src="./imges/partners-2.svg" alt="partner" class="img-fluid" />
+          <img src="./imges/partners-3.svg" alt="partner" class="img-fluid" />
+          <img src="./imges/partners-4.svg" alt="partner" class="img-fluid" />
+          <img src="./imges/partners-5.svg" alt="partner" class="img-fluid" />
+          <img src="./imges/partners-3.svg" alt="partner" class="img-fluid" />
+
+          <img src="./imges/partners-1.svg" alt="partner" class="img-fluid" />
+          <img src="./imges/partners-2.svg" alt="partner" class="img-fluid" />
+          <img src="./imges/partners-3.svg" alt="partner" class="img-fluid" />
+          <img src="./imges/partners-4.svg" alt="partner" class="img-fluid" />
+          <img src="./imges/partners-5.svg" alt="partner" class="img-fluid" />
+          <img src="./imges/partners-2.svg" alt="partner" class="img-fluid" />
+        </div>
+      </div>
+    </div>
+    <div class="container mt-5 p-4">
+      <div class="d-flex align-items-center gap-3 mb-4">
+        <span class="badge rounded-pill bg-success px-3 py-3">08</span>
+        <span class="btn btn-dark rounded-pill px-4 py-1">FAQs</span>
+      </div>
+
+      <h1 class="mt-4 fw-bold text-center">Frequently asked questions</h1>
+
+      <p class="text-muted text-center">
+        Discover how we tailor our solutions <br />
+        to meet unique needs, delivering impactful strategies, personalized
+        branding, <br />
+        and exceptional customer experiences.
+      </p>
+
+      <div class="container mt-5">
+        <div class="accordion" id="faqAccordion">
+          <!-- FAQ 1 -->
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="heading1">
+              <button
+                class="accordion-button"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#q1"
+              >
+                What services does your agency offer?
+              </button>
+            </h2>
+            <div
+              id="q1"
+              class="accordion-collapse collapse show"
+              data-bs-parent="#faqAccordion"
+            >
+              <div class="accordion-body">
+                Yes, we provide post-launch support to ensure smooth
+                implementation and offer maintenance packages.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 2 -->
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="heading2">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#q2"
+              >
+                How long does a typical project take?
+              </button>
+            </h2>
+            <div
+              id="q2"
+              class="accordion-collapse collapse"
+              data-bs-parent="#faqAccordion"
+            >
+              <div class="accordion-body">
+                Project timelines usually range from 2–8 weeks depending on
+                complexity.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 3 -->
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="heading3">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#q3"
+              >
+                Do you offer custom designs, or templates?
+              </button>
+            </h2>
+            <div
+              id="q3"
+              class="accordion-collapse collapse"
+              data-bs-parent="#faqAccordion"
+            >
+              <div class="accordion-body">
+                We offer both custom designs and high-quality templates.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 4 -->
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="heading4">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#q4"
+              >
+                What's the cost of a project?
+              </button>
+            </h2>
+            <div
+              id="q4"
+              class="accordion-collapse collapse"
+              data-bs-parent="#faqAccordion"
+            >
+              <div class="accordion-body">
+                Pricing depends on project size, features, and complexity.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 5 -->
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="heading5">
+              <button
+                class="accordion-button collapsed"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#q5"
+              >
+                Do you provide ongoing support?
+              </button>
+            </h2>
+            <div
+              id="q5"
+              class="accordion-collapse collapse"
+              data-bs-parent="#faqAccordion"
+            >
+              <div class="accordion-body">
+                Yes, we offer monthly and yearly support plans.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <section class="py-5 mt-5 bg-light">
+      <div class="container text-center">
+        <!-- Header badges -->
+        <div
+          class="d-flex justify-content-center align-items-center gap-3 mb-4"
+        >
+          <span class="badge rounded-pill bg-success px-3 py-3">09</span>
+          <button class="btn btn-dark rounded-pill px-4 py-2">Resources</button>
+        </div>
+
+        <!-- Title -->
+        <h1 class="fw-bold">Recent news</h1>
+
+        <!-- Subtitle -->
+        <h4 class="text-muted mt-3 mx-auto w-75">
+          Explore the latest trends, bold projects, and creative insights from
+          our agency — shaping the future of branding, digital experiences, and
+          storytelling.
+        </h4>
+      </div>
+    </section>
+
+    <!-- BLOG IMAGES -->
+    <section class="bg-white">
+      <div class="container my-5 pb-4">
+        <div class="row g-4 mt-3">
+          <div class="col-md-6">
+            <div class="card image-card">
+              <img src="./imges/resources-1.jpg" alt="Campaign" />
+              <div class="card-body">
+                <p class="date">Dec 24, 2025</p>
+                <h5 class="title">A campaign that connects</h5>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3">
+            <div class="card image-card">
+              <img src="./imges/resources-2.jpg" alt="Brand redesign" />
+              <div class="card-body">
+                <p class="date">Dec 24, 2025</p>
+                <h5 class="title">
+                  Breaking boundaries with our latest brand redesign
+                </h5>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3">
+            <div class="card image-card">
+              <img src="./imges/resources-3.jpg" alt="Design recognition" />
+              <div class="card-body">
+                <p class="date">Dec 24, 2025</p>
+                <h5 class="title">Recognized for design</h5>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- CONTACT -->
+    <section class="bg-white">
+      <div class="container py-5">
+        <!-- Header Buttons -->
+        <div class="d-flex align-items-center gap-3 mb-4">
+          <span class="badge rounded-pill bg-success px-3 py-3">10</span>
+          <button class="btn btn-dark rounded-pill px-4 py-2">
+            Contact us
+          </button>
+        </div>
+
+        <!-- Title -->
+        <h1 class="fw-bold text-center mb-5 text-dark">Get in touch</h1>
+
+        <div class="row">
+          <!-- Left Text -->
+          <div class="col-lg-4 mb-4">
+            <p class="text-secondary fs-5">
+              Let's collaborate and create something amazing! <br />
+              Tell me about your project — I'm all ears.
+            </p>
+          </div>
+
+          <!-- Form -->
+          <div class="col-lg-8">
+            <form>
+              <div class="mb-3">
+                <label class="form-label text-muted">Name</label>
+                <input type="text" class="form-control" />
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label text-muted">Email</label>
+                <input type="email" class="form-control" />
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label text-muted"
+                  >Tell us about your project</label
+                >
+                <textarea class="form-control" rows="4"></textarea>
+              </div>
+
+              <button
+                type="submit"
+                class="btn btn-success rounded-pill px-5 py-3 fw-semibold w-100"
+              >
+                Submit message
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white pt-5 pb-3 mt-5">
+      <div class="container-fluid">
+        <div class="row px-4 justify-content-between">
+          <!-- Left Section -->
+          <div class="col-lg-5 col-md-4 mb-4">
+            <h2 class="fw-bold fs-2 mb-4">Build something together?</h2>
+
+            <div class="d-flex align-items-center text-secondary mb-3">
+              <div
+                class="rounded-circle border border-success text-success d-flex justify-content-center align-items-center me-2"
+                style="width: 32px; height: 32px"
+              >
+                <i class="bi bi-arrow-up-right"></i>
+              </div>
+              info@wrappixel.com
+            </div>
+
+            <div class="d-flex align-items-center text-secondary">
+              <div
+                class="rounded-circle border border-success text-success d-flex justify-content-center align-items-center me-2"
+                style="width: 32px; height: 32px"
+              >
+                <i class="bi bi-geo-alt-fill"></i>
+              </div>
+              123 Main Street, New York
+            </div>
+          </div>
+
+          <!-- Links -->
+          <div class="col-lg-2 col-md-3 mb-4">
+            <ul class="list-unstyled">
+              <li>
+                <a href="#" class="text-white text-decoration-none py-1 d-block"
+                  >Home</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-white text-decoration-none py-1 d-block"
+                  >About</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-white text-decoration-none py-1 d-block"
+                  >Services</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-white text-decoration-none py-1 d-block"
+                  >Work</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-white text-decoration-none py-1 d-block"
+                  >Terms</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-white text-decoration-none py-1 d-block"
+                  >Privacy Policy</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-white text-decoration-none py-1 d-block"
+                  >Error 404</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Social -->
+          <div class="col-lg-3 col-md-3 mb-4">
+            <ul class="list-unstyled">
+              <li>
+                <a href="#" class="text-white text-decoration-none py-1 d-block"
+                  >Facebook</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-white text-decoration-none py-1 d-block"
+                  >Instagram</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-white text-decoration-none py-1 d-block"
+                  >Twitter</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Copyright -->
+          <div class="col-lg-2 col-md-2 text-end d-none d-md-block">
+            <p class="mb-0 text-white-50">© Studiova copyright 2025</p>
+          </div>
+        </div>
+
+        <!-- Bottom -->
+        <div class="row px-4 mt-3">
+          <div class="col-12 text-md-center">
+            <p class="text-muted small">
+              Distributed by <strong class="text-white-50">ThemeWagon</strong>
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- إغلاق BODY الصحيح -->
+  </body>
+</html>
